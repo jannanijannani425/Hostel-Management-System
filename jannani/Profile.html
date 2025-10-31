@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+	<html lang = "en">
+		<head>
+			<title>Hostel Management System</title>
+			<meta charset = 'utf-8'>
+		</head>
+		<style type="text/css"> 
+		#container
+		{
+			width:100%;
+			background-color:lightCyan;
+		}
+		#logo
+		{	
+			margin-top:5px;
+			text-align:left;
+			display:inline-block;
+		}
+		#main1
+		{
+			
+			padding-top:120px;
+			position:absolute;
+			text-decoration:underline;
+			display:inline-block;
+			
+		}
+		.main 
+		{
+			background-color:lightblue;
+			padding: 40px;
+			text-align: center;
+		}
+		#main
+		{
+			
+			animation:color 4s infinite alternate;
+			transition:0.5s;
+		}
+		@keyframes color
+		{
+			0%
+			{
+				color:darkblue;
+			}
+			25%
+			{ 
+				color:darkmagenta;
+			}
+			50%
+			{
+				color:marron;
+			}
+			75%
+			{
+				color:Teal;
+			}
+			100%
+			{
+				color:MediumVioletRed;
+			}
+		}
+		.profile-box 
+		{
+		  display: inline-block;
+		  background-color: #fff;
+		  border: 2px solid #bbb;
+		  padding: 30px 40px;
+		  border-radius: 10px;
+		  width: 400px;
+		  text-align: left;
+		}
+		.profile-box h3
+		{
+			text-align: center;
+			margin-bottom: 20px;
+			text-decoration: underline;
+		}
+		label
+		{
+			display: block;
+			margin-top: 10px;
+			font-weight: bold;
+		}
+		input, textarea 
+		{
+			width: 100%;
+			padding: 8px;
+			margin-top: 5px;
+			border-radius: 5px;
+			border: 1px solid #aaa;
+		}
+		textarea 
+		{
+			height: 60px;
+			resize: none;
+		}
+		button 
+		{
+			display: block;
+			margin: 20px auto 0;
+			background-color: #0077b6;
+			color: white;
+			padding: 8px 20px;
+			border-radius: 5px;
+			cursor: pointer;
+			font-weight: bold;
+		}
+		#foot
+		{
+			width:100%;
+			background-color:Darkgrey;
+		}
+		#foot td
+		{
+			padding:0;
+			
+		}
+		#foot p
+		{
+			vertical-align:top;
+		}
+		</style>
+		<body>
+			<div id="container">
+				<header>
+					<img id="logo"src="SMCG.png" width="180">
+					<main id="main1">
+						<h3 id="welcomeText">Welcome, Student Dashboard </h3>
+						<a href="#" onclick="logout()">Logout</a>
+					</main>
+				</header>
+			<section class="main">
+		  <div class="profile-box">
+			<h3>Student Profile</h3>
+
+			<form id ="studentForm" onsubmit="onSubmit(event)">
+			  <label>Name:</label>
+			  <input type="text" name="name" required>
+
+			  <label>Roll No:</label>
+			  <input type="text" name="roll" required>
+
+			  <label>Room No:</label>
+			  <input type="text" name="room" required>
+
+			  <label>Email:</label>
+			  <input type="email" name="email" required>
+
+			  <label>Phone No:</label>
+			  <input type="text" name="phone" required>
+
+			  <label>Address:</label>
+			  <textarea name="address" required></textarea>
+
+			  <button type="submit">Submit</button>
+			  
+			</form>
+			<a href="Dash.html"><button>Back To Home</button>
+		  </div>
+		</section>
+		
+			<footer>
+				<div>
+					<table id="foot">
+						<tr>
+							<td>
+								<img src="hicon.jpg" width="300" height="150">
+							</td>
+								<td>
+									<h3>Contact Info</h3>
+									<p>Phone: +91 8056689187</p>
+									<p>Email: hosteladmin@gmail.com</p>
+									<p>Address: SMC Hostel, Chennai</p>
+								</td>
+								<td>
+									<h3>Quick Link</h3>
+									<a href="index.html">Home</a><br> 
+									<a href="About.html">About Us</a><br>
+									<a href="Room.html">Room/Fee</a><br> 
+									<a href="Contact.html">Contact</a><br> 
+									<a href="Login.html">Student Login</a>
+								</td>
+								<td>
+									<center><p>© 2025 Hostel Management System | All Rights Reserved</p><center>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</footer>
+				</div>
+				<script type="text/javascript">
+					const username = localStorage.getItem("username");
+					if (username)
+					{
+						document.getElementById("welcomeText").textContent = "welcome,"+username ;
+					}
+					else
+					{
+						window.location.href = "Login.html";
+					}
+					function logout()
+					{
+						localStorage.removeItem("username");
+						window.location.href = "Dash.html";
+					}
+					function onSubmit(event)
+					{   
+						event.preventDefault();
+						alert("Your profile submitted successfully!");
+						document.getElementById("studentForm").reset();
+					}
+				</script>
+		</body>
+	</html>

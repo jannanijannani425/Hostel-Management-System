@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+	<html lang = "en">
+		<head>
+			<title>Hostel Management System</title>
+			<meta charset = 'utf-8'>
+		</head>
+		<style type="text/css"> 
+		#container
+		{
+			width:100%;
+			background-color:lightCyan;
+		}
+		#logo
+		{	
+			margin-top:12px;
+			text-align:left;
+			display:inline-block;
+		}
+		#main1
+		{
+			text-align:center;
+			padding:60px;
+			position:absolute;
+			display:inline-block;
+		}
+		#gal
+		{
+			background-color:pink;
+		}
+		h4
+		{
+			display:inline-block;
+			padding-left:30px;
+		}
+		.img
+		{
+			width:80%;
+			height:250px;
+			border-radius:10px;
+			margin:5px;
+			padding:5px;
+			
+		}
+		#text
+		{
+			font-size:20px;
+			animation:color 4s infinite alternate;
+			transition:0.5s;
+		}
+		@keyframes color
+		{
+			0%
+			{
+				color:darkblue;
+			}
+			25%
+			{ 
+				color:darkmagenta;
+			}
+			50%
+			{
+				color:marron;
+			}
+			75%
+			{
+				color:crismon;
+			}
+			100%
+			{
+				color:orangered;
+			}
+		}
+		#foot
+		{
+			width:100%;
+			background-color:Darkgrey;
+		}
+		#foot td
+		{
+			padding:0;
+			
+		}
+		#foot p
+		{
+			vertical-align:top;
+		}
+		.notice Content
+		{
+			flex: 1;
+		}
+		img:hover
+		{
+			transform: scale(1.02);
+			transition:0.05s;
+		}
+		</style>
+		<body>
+			<div id="container">
+				<header>
+					<img id="logo"src="SMCG.png" width="180">
+					<main id="main1">
+						<h2> HOSTEL MANAGEMENT SYSTEM </h2>
+						<a href="index.html">Home</a> |
+						<a href="About.html">About Us</a> |
+						<a href="Room.html">Room/Fee</a> |
+						<a href="Services.html">Services</a> |
+						<a href="Gallery.html">Gallery</a> |
+						<a href="Notices.html">Notices</a> |
+						<a href="Contact.html">Contact</a> |
+						<a href="Login.html">Student Login</a>
+					</main>
+			    </header>
+				<section id="gal">
+					<center>
+						<h4>Hostel Notice Board:</h4>
+						<h4 id="text">"Stay updated with the latest announcements and circulars"</h4>
+					</center>
+				</section>
+				<section>
+					<div>
+						<table>
+							<tr>
+								<td>
+									<img class="img" src="mess.jpg">
+								</td>
+								<td>
+									<div class="notice-content">
+										<h3>Mess Timing</h3>
+										<p><strong>Title:</strong> New Weekend Mess Schedule</p>
+										<p><strong>Content:</strong> From this Sunday, breakfast will be served from 8:00 to 9:30AM,and lunch from 7:00 PM to 8:30 PM.</p>
+										<p><strong>Date:</strong> 19 October 2025</p>
+										<button class="btn" onclick="addition(0)">Read More..</button>
+										<p class="extra" style="display: none"><strong>Additional Info:</strong> Students must return to the hostel before 8:00 PM. Mess tokens must be collected one day prior. 
+																Cleanliness should be maintained inside the dining hall..</p>
+									</div>
+								</td>
+								<td>
+									<img class="img" src="Room2.jpeg" width="500">
+								</td>
+								<td>
+									<div class="notice-content">
+										<h3>Room Inception</h3>
+										<p><strong>Title:</strong> Weekend cleaning</p>
+										<p><strong>Content:</strong> from this Sunday, kindly clean your room for weekly once.</p>
+										<p><strong>Date:</strong> 19 October 2025</p>
+										<button class="btn" onclick="addition(1)">Read More..</button>
+										<p class="extra" style="display: none"><strong>Additional Info:</strong> Wardens will visit rooms for inspection every Monday morning. Keep your beds arranged and avoid keeping personal items on shared tables.</
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<img class="img" src="gate.png">
+								</td>
+								<td>
+									<div class="notice-content">
+										<h3>Gate Pass Reminder</h3>
+										<p><strong>Title:</strong> Weekend Outing Rules</p>
+										<p><strong>Content:</strong> Students are reminded to submit gate pass requests before Friday 5:00 PM. Late entries will not be accepted.</p>
+										<p><strong>Date:</strong> 19 October 2025</p>
+										<button class="btn" onclick="addition(2)">Read More..</button>
+										<p class="extra" style="display: none"><strong>Additional Info:</strong> Only 2 outings per month are allowed. Always sign the exit register at the gate and return before 8:00 PM..</p>
+								</td>
+								<td>
+									<img class="img" src="fee.png">
+								</td>
+								<td>
+									<div class="notice-content">
+										<h3>Hostel Fees Payment</h3>
+										<p><strong>Title:</strong> Hostel Fees Reminder</p>
+										<p><strong>Content:</strong> Students are informed to pay their hostel fees on or before 25 October 2025. Late payments will attract a fine as per hostel rules..</p>
+										<p><strong>Date:</strong> 20 October 2025</p>
+										<button class="btn" onclick="addition(3)">Read More..</button>
+										<p class="extra" style="display: none"><strong>Additional Info:</strong>  Payment can be made online through the student portal or at the hostel office.Keep your payment receipt safely for future reference.</p>
+								</td>
+							</tr>
+						</table>
+						<script>
+							function addition(btnIndex)
+							{
+								var allExtra = document.getElementsByClassName("extra");
+								var allButtons = document.getElementsByClassName("btn");
+							  
+							  if (allExtra[btnIndex].style.display ==="none")
+							  {
+								allExtra[btnIndex].style.display = "block";
+								allButtons[btnIndex].innerText = "Read Less..";
+							   }
+							  else
+							  {
+								allExtra[btnIndex].style.display = "none";
+								allButtons[btnIndex].innerText = "Read More..";
+							   }
+							}
+						</script>
+					</div>
+				</section>
+				<footer>
+					<div>
+						<table id="foot">
+							<tr>
+								<td>
+									<img src="hicon.jpg" width="300" height="150">
+								</td>
+								<td>
+									<h3>Contact Info</h3>
+									<p>Phone: +91 8056689187</p>
+									<p>Email: hosteladmin@gmail.com</p>
+									<p>Address: SMC Hostel, Chennai</p>
+								</td>
+								<td>
+									<h3>Quick Link</h3>
+									<a href="index.html">Home</a><br> 
+									<a href="About.html">About Us</a><br>
+									<a href="Room.html">Room/Fee</a><br> 
+									<a href="Contact.html">Contact</a><br> 
+									<a href="Login.html">Student Login</a>
+								</td>
+								<td>
+									<center><p>© 2025 Hostel Management System | All Rights Reserved</p><center>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</footer>
+			</div>
+		</body>
+	</html>		
+			

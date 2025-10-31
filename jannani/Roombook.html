@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+	<html lang = "en">
+		<head>
+			<title>Hostel Management System</title>
+			<meta charset = 'utf-8'>
+		</head>
+		<style type="text/css"> 
+		#container
+		{
+			width:100%;
+			background-color:lightCyan;
+		}
+		#logo
+		{	
+			margin-top:5px;
+			text-align:left;
+			display:inline-block;
+		}
+		header
+		{
+			display:flex;
+			align-items:center;
+			justify-content:space-between;
+			background-color: lightcyan;
+			padding: 5px 20px;
+		}
+		#header-center
+		{
+			flex:1;
+			text-align: center;
+			font-size:20px;
+			font-weight:bold;
+			text-decoration:underline;
+		}
+		#header-center
+		{
+			
+			animation:color 4s infinite alternate;
+			transition:0.5s;
+		}
+		@keyframes color
+		{
+			0%
+			{
+				color:darkblue;
+			}
+			25%
+			{ 
+				color:darkmagenta;
+			}
+			50%
+			{
+				color:marron;
+			}
+			75%
+			{
+				color:Teal;
+			}
+			100%
+			{
+				color:MediumVioletRed;
+			}
+		}
+		h2
+		{
+			text-align:center;
+		}
+		#contain
+		{
+			background-color:lightBlue;
+		}
+		form
+		{
+			background-color:LavenderBlush;
+			padding:30px 40px;
+			border-radius:10px;
+			display:inline-block;
+			text-align:left;
+			margin:auto;
+		}
+		label
+		{
+			font-weight:bold;
+			display:block;
+			margin-top:10px;
+		}
+		input, select, textarea 
+		{
+			width: 100%;
+			padding: 8px;
+			margin-top: 5px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+		}
+		button 
+		{
+		  margin-top: 15px;
+		  background-color:grey;
+		  color: white;
+		  padding: 10px 20px;
+		  border: none;
+		  border-radius: 6px;
+		  cursor: pointer;
+		  
+		}
+		#foot
+		{
+			width:100%;
+			background-color:Darkgrey;
+		}
+		#foot td
+		{
+			padding:0;
+			
+		}
+		#foot p
+		{
+			vertical-align:top;
+		}
+		</style>
+		<body>
+			<div id="container">
+				<header>
+					<img id="logo"src="SMCG.png" width="180">
+					<div id="header-center">
+						<h2 id="welcomeText"> Welcome, Student Dashboard </h2>
+					</div>
+						<a href="Dash.html">Logout</a>
+					</div>
+				</header>
+				<div id="contain">
+					<center>
+					<h2>Room Booking</h2>
+					<form id="roomForm" onsubmit="onSubmit(event)">
+						<label for="name">Student Name:</label>
+						<input type="text" id="name" required>
+
+						<label for="roll">Register Number:</label>
+						<input type="text" id="roll" required>
+
+						<label for="roomType">Room Type:</label>
+						<select id="roomType" required>
+						  <option value="">Select Room Type</option>
+						  <option value="Single">Single Room</option>
+						  <option value="Double">Double Room</option>
+						  <option value="Triple">Triple Room</option>
+						</select>
+
+						<label for="stay">Duration of Stay (months):</label>
+						<input type="number" id="stay" min="1" max="12" required>
+
+						<label for="reason">Reason for Booking:</label>
+						<textarea id="reason" rows="3" required></textarea>
+						<button type="submit"> Booking Now</button>
+
+					</form>
+					
+					</center>
+				</div>
+			</div>
+			<footer>
+					<div>
+						<table id="foot">
+							<tr>
+								<td>
+									<img src="hicon.jpg" width="300" height="150">
+								</td>
+								<td>
+									<h3>Contact Info</h3>
+									<p>Phone: +91 8056689187</p>
+									<p>Email: hosteladmin@gmail.com</p>
+									<p>Address: SMC Hostel, Chennai</p>
+								</td>
+								<td>
+									<h3>Quick Link</h3>
+									<a href="index.html">Home</a><br> 
+									<a href="About.html">About Us</a><br>
+									<a href="Room.html">Room/Fee</a><br> 
+									<a href="Contact.html">Contact</a><br> 
+									<a href="Login.html">Student Login</a>
+								</td>
+								<td>
+									<center><p>© 2025 Hostel Management System | All Rights Reserved</p><center>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</footer>
+			<script type="text/javascript">
+					const username = localStorage.getItem("username");
+					if (username)
+					{
+						document.getElementById("welcomeText").textContent = "welcome,"+username ;
+					}
+					else
+					{
+						window.location.href = "Login.html";
+					}
+					function logout()
+					{
+						localStorage.removeItem("username");
+						window.location.href = "Dash.html";
+					}
+					function onSubmit(event)
+					{   
+						event.preventDefault();
+						alert("Your Room Allocated Successfully!");
+						document.getElementById("roomForm").reset();
+					}
+			</script>>
+		</body>
+	</html>

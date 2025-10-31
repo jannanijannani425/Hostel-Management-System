@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+	<html lang = "en">
+		<head>
+			<title>Hostel Management System</title>
+			<meta charset = 'utf-8'>
+		</head>
+		<style type="text/css"> 
+		#container
+		{
+			width:100%;
+			background-color:lightCyan;
+		}
+		#logo
+		{	
+			margin-top:5px;
+			text-align:left;
+			display:inline-block;
+		}
+		h3
+		{
+			text-shadow:1px 2px 3px SaddleBrown;
+		}
+		header
+		{
+			display:flex;
+			align-items:center;
+			justify-content:space-between;
+			background-color: lightcyan;
+			padding: 5px 20px;
+			margin-right:90px;
+		}
+		.header-center
+		{
+			flex:1;
+			text-align: center;
+			font-size:24px;
+		}
+		#text
+		{
+			
+			animation:color 4s infinite alternate;
+			transition:0.5s;
+		}
+		@keyframes color
+		{
+			0%
+			{
+				color:darkblue;
+			}
+			25%
+			{ 
+				color:darkmagenta;
+			}
+			50%
+			{
+				color:marron;
+			}
+			75%
+			{
+				color:Teal;
+			}
+			100%
+			{
+				color:MediumVioletRed;
+			}
+		}
+		section
+		{
+            width: 85%;
+            margin: 40px auto;
+            background-color: LavenderBlush;
+            border: 2px solid grey;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0px 0px 10px gray;
+        }
+		table 
+		{
+            width: 100%;
+            border-collapse: collapse;
+            background-color: pink;
+        }
+        th, td 
+		{
+            border: 2px solid white;
+            padding: 12px;
+            text-align: center;
+        }
+        th 
+		{
+            background-color: navy;
+            color: white;
+        }
+        tr:nth-child(odd) 
+		{
+            background-color:HotPink;
+        }
+        .btn 
+		{
+            display: block;
+            width: 150px;
+            margin: 30px auto 40px;
+            padding: 10px;
+            background-color: #004d66;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .btn:hover 
+		{
+            background-color: #007a99;
+        }
+		</style>
+		<body>
+			<div id="container">
+				<header>
+					<img id="logo"src="SMCG.png" width="180">
+					<div class="header-center">
+						<h3 id="text">Hostel Notice Board</h3>
+					</div>
+						<a href="Dash.html">Logout</a>
+				</header>
+				<section>
+					<table>
+						<tr>
+							<th>Date</th>
+							<th>Notice Title</th>
+							<th>Description</th>
+							<th>Attachment</th>
+						</tr>
+						<tr>
+							<td>25-Oct-2025</td>
+							<td>Power Cut Notice</td>
+							<td>Scheduled power cut from 10 AM to 12 PM due to maintenance work.</td>
+							<td><a href="#">View File</a></td>
+						</tr>
+						<tr>
+							<td>27-Oct-2025</td>
+							<td>Room Inspection</td>
+							<td>Warden will inspect all rooms between 5 PM and 6 PM. Keep rooms clean.</td>
+							<td><a href="#">View File</a></td>
+						</tr>
+						<tr>
+							<td>30-Oct-2025</td>
+							<td>Mess Bill Payment</td>
+							<td>All students should pay their mess bill before 31st October 2025.</td>
+							<td><a href="#">View File</a></td>
+						</tr>
+						<tr>
+							<td>02-Nov-2025</td>
+							<td>Cleanliness Drive</td>
+							<td>Participate in the hostel cleanliness activity this Sunday 8 AM onwards.</td>
+							<td><a href="#">View File</a></td>
+						</tr>
+					</table>
+					<a href="Dash.html">
+					<button class="btn">Back</button></a>
+				</section>
+			</div>
+		</body>
+	</html>

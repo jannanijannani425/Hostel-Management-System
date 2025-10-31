@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+	<html lang = "en">
+		<head>
+			<title>Hostel Management System</title>
+			<meta charset = 'utf-8'>
+			<link rel="stylesheet" href="css/bootstrap.mim.css">
+		</head>
+		<style type="text/css"> 
+		#container
+		{
+			width:100%;
+			background-color:lightCyan;
+		}
+		#logo
+		{	
+			margin-top:12px;
+			text-align:left;
+			display:inline-block;
+		}
+		#main1
+		{
+			text-align:center;
+			padding:60px;
+			position:absolute;
+			display:inline-block;
+		}
+		#foot
+		{
+			width:100%;
+			background-color:Darkgrey;
+		}
+		#foot td
+		{
+			padding:0;
+			
+		}
+		#foot p
+		{
+			vertical-align:top;
+		}
+		.img-text
+		{
+			position:absolute;
+			top:190%;
+			left:10%;
+			color:black;
+			font-size:25px;
+			font-weight:bold;
+		}
+		.button
+		{
+			position:absolute;
+			top:200%;
+			left:30%;
+			border:2px solid Darkgrey;
+			font-weight:bold;
+		}
+		.img
+		{
+			border-radius:5px;
+		}
+		#room table
+		{
+		    border-collapse: separate;
+			border-spacing:5px;
+		}
+		#room h2,h4
+		{
+			color:MediumVioletRed;
+		}
+		#room td
+		{
+			background-color:pink;
+			border-radius:5px;
+		}
+		#room td:hover
+		{
+			transform: scale(1.02);
+			transition:0.05s;
+		}
+		.extra
+		{
+			text-align:center;
+			border-radius:5px;
+		}
+		.extra h2
+		{
+			color:MediumVioletRed;
+			text-align:center;
+			text-decoration:underline;
+		}
+		.extra th
+		{
+			color:PaleVioletRed;
+			text-decoration:underline;
+		}
+		.extra th,td
+		{
+			padding:8px;
+			
+		}
+		.book
+		{
+			border-radius:10px;
+		}
+		</style>
+		<body>
+			<div id="container">
+				<header>
+					<img id="logo"src="SMCG.png" width="180">
+					<main id="main1">
+						<h2> HOSTEL MANAGEMENT SYSTEM </h2>
+						<a href="index.html">Home</a> |
+						<a href="About.html">About Us</a> |
+						<a href="Room.html">Room/Fee</a> |
+						<a href="Services.html">Services</a> |
+						<a href="Gallery.html">Gallery</a> |
+						<a href="Notices.html">Notices</a> |
+						<a href="Contact.html">Contact</a> |
+						<a href="Login.html">Student Login</a>
+					</main>
+			    </header>
+				<section>
+					<div>
+						<table id="room">
+							<tr>
+								<td>
+									<center><h2>Single Room</h2></center>
+									<img class="img"src="Room1.jpg" width="380" height="300">
+									<p>Perfect for Student Who Prefer Privacy and a peaceful environment.<br> Each Room is furnished and well-ventilated.</p>
+									<h4>Facilities:</h4>
+									<ul>
+										<li>Single cot with mattress</li>
+										<li>Study table and chair</li>
+										<li>Personal Cupboard</li>
+										<li>Attached bathroom</li>
+										<li>24/7 electricity and wi-fi</li>
+									</ul>
+									<h4>Fee:</h4>
+									<ul>
+										<li>Per Month - $6,000</li>
+										<li>Deposit - $10,000</li>
+										<li>Mess - $3,000</li>
+									</ul>
+								</td>
+								<td>
+									<center><h2>Double Room</h2></center>
+									<img class="img"src="Room2.jpeg" width="380" height="300">
+									<p>Ideal for two students Sharing a comfortable and furnished space.</p>
+									<h4>Facilities:</h4>
+									<ul>
+										<li>Two Separate cots & tables</li>
+										<li>Shared Cupboard & storage</li>
+										<li>Attached /shared bathroom</li>
+										<li>24/7 electricity and wi-fi</li>
+									</ul>
+									<h4>Fee:</h4>
+									<ul>
+										<li>Per Month - $4,500</li>
+										<li>Deposit - $8,000</li>
+										<li>Mess - $3,000</li>
+									</ul>
+								</td>
+								<td>
+									<center><h2>Triple Room</h2></center>				
+									<img class="img"src="Room3.jpg" width="380" height="300">
+									<p>Afforadable and friendly environment for three students sharing a neat room </p>
+									<h4>Facilities:</h4>
+									<ul>
+										<li>Three cots & tables</li>
+										<li>Shared Cupboard & storage</li>
+										<li>Common bathroom</li>
+										<li>24/7 electricity and wi-fi</li>
+										<li>Weekly Maintenance</li>
+									</ul>
+									<h4>Fee:</h4>
+									<ul>
+										<li>Per Month - $3,500</li>
+										<li>Deposit - $5,000</li>
+										<li>Mess - $3,000</li>
+									</ul>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</section>
+				<section>
+					<div class="extra">
+						<table>
+							<tr>
+								<td>
+									<img class="book"src="room.jpg" width="750" height="250">
+									<h3 class="img-text">"Reserve your comfort, anytime, anywhere"</h3>
+									<a href="Login.html">
+										<button class="button">Book Now</button>
+									</a>
+								</td>
+								<td>
+									<table>
+									<h2>Extra Charges</h2>
+										<tr>
+											<th>Services</th>
+											<th>Charges</th>
+										</tr>
+										<tr>
+											<td>Laundry:</td>
+											<td>$200</td>
+										</tr>
+										<tr>
+											<td>Parking:</td>
+											<td>$150</td>
+										</tr>
+										<tr>
+											<td>Electricity:</td>
+											<td>As per Usage</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</section>
+				<footer>
+					<div>
+						<table id="foot">
+							<tr>
+								<td>
+									<img src="hicon.jpg" width="300" height="150">
+								</td>
+								<td>
+									<h3>Contact Info</h3>
+									<p>Phone: +91 8056689187</p>
+									<p>Email: hosteladmin@gmail.com</p>
+									<p>Address: SMC Hostel, Chennai</p>
+								</td>
+								<td>
+									<h3>Quick Link</h3>
+									<a href="index.html">Home</a><br> 
+									<a href="About.html">About Us</a><br>
+									<a href="Room.html">Room/Fee</a><br> 
+									<a href="Contact.html">Contact</a><br> 
+									<a href="Login.html">Student Login</a>
+								</td>
+								<td>
+									<center><p>© 2025 Hostel Management System | All Rights Reserved</p><center>
+								</td>
+							</tr>
+						</table>
+					</div>
+				</footer>
+				<script src="js/bootstrap.bundle.min.js"></script>
+			</div>
+		</body>
+	</html>
